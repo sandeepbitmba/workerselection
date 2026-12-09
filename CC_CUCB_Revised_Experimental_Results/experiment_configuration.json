@@ -1,0 +1,43 @@
+{
+    "dataset": "f1200503_anonymized.csv",
+    "number_of_annotations": 900,
+    "number_of_tasks": 60,
+    "number_of_workers": 44,
+    "eligible_workers_per_task": 15,
+    "selected_workers_per_task": 5,
+    "context_dimension": 12,
+    "context_features": [
+        "intercept",
+        "topic_325",
+        "topic_330",
+        "topic_350",
+        "topic_362",
+        "topic_378",
+        "topic_379",
+        "topic_400",
+        "topic_414",
+        "topic_677",
+        "topic_690",
+        "doc_length_norm"
+    ],
+    "reward_mapping": {
+        "highly relevant": 1,
+        "relevant": 1,
+        "not relevant": 0
+    },
+    "number_of_independent_runs": 30,
+    "base_seed": 2026,
+    "ridge_lambda": 1.0,
+    "confidence_alpha": 1.0,
+    "epsilon": 0.1,
+    "algorithms": [
+        "Random",
+        "UCB",
+        "Epsilon-Greedy",
+        "LinUCB",
+        "Contextual-TS",
+        "CC-CUCB"
+    ],
+    "missing_pairs_treatment": "Unavailable; not assigned zero reward",
+    "oracle": "Hindsight top-K benchmark; not an online algorithm"
+}
